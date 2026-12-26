@@ -1,0 +1,9 @@
+#names{
+    color: transparent;
+    font-weight: 500;
+    font-size: 100;
+    background: linear-gradient(120deg , #FFF1A8, #D4AF37, #B8860B, #FFE08A, #8B6508);
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+}
